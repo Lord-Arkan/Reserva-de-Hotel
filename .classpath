@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="dist/HotelReservation.jar"/>
+	<classpathentry kind="lib" path="dist/lib/AbsoluteLayout.jar"/>
+	<classpathentry kind="lib" path="dist/lib/jasperreports-6.21.4.jar"/>
+	<classpathentry kind="lib" path="dist/lib/jasperreports-annotation-processors-6.21.4.jar"/>
+	<classpathentry kind="lib" path="dist/lib/jasperreports-castor-6.21.4.jar"/>
+	<classpathentry kind="lib" path="dist/lib/jasperreports-chart-customizers-6.21.4.jar"/>
+	<classpathentry kind="lib" path="dist/lib/jasperreports-chart-themes-6.21.4.jar"/>
+	<classpathentry kind="lib" path="dist/lib/jasperreports-custom-visualization-6.21.4.jar"/>
+	<classpathentry kind="lib" path="dist/lib/jasperreports-fastexcel-6.21.4.jar"/>
+	<classpathentry kind="lib" path="dist/lib/jasperreports-fonts-6.21.4.jar"/>
+	<classpathentry kind="lib" path="dist/lib/jcalendar-1.4.jar"/>
+	<classpathentry kind="lib" path="dist/lib/mysql-connector-j-8.2.0.jar"/>
+	<classpathentry kind="output" path="build/classes"/>
+</classpath>
